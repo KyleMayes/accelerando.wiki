@@ -16,7 +16,7 @@ Requirements:
 One simple way to include **accelerando** in your project is to add it as a **git** submodule, as shown below.
 
 ```
-> git submodule add git@github.com:KyleMayes/accelerando.git subprojects/accelerando
+git submodule add git@github.com:KyleMayes/accelerando.git subprojects/accelerando
 ```
 
 Once **accelerando** is available to your project, the Meson build system makes it easy to build it as a part of your project. The line below can be added to your `meson.build` file to add **accelerando** as a subproject.
